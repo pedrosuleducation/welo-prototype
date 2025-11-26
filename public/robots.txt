@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /my-welo/
+Disallow: /admin/
+Allow: /
+Sitemap: https://welo.education/sitemap.xml
